@@ -23,7 +23,7 @@ I lead software engineering at DC BLOX, where my team builds the platforms behin
 
 I still enjoy getting into the code. I also enjoy helping people grow, untangling complicated systems, and giving teams the structure and freedom to do good work.
 
-{% include feature_row %}
+{% include feature_row type="left" %}
 
 ## How I got here
 
