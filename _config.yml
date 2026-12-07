@@ -6,6 +6,8 @@ description: Engineering leader, builder, writer
 url: https://mike-norris.github.io
 baseurl: /mike-norris.io
 locale: en-US
+repository: mike-norris/mike-norris.io
+og_image: /assets/images/mike-norris.jpg
 
 author:
   name: Mike Norris
