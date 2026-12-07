@@ -41,6 +41,8 @@ I enjoy writing and exploring questions about faith, responsibility, and family,
 
 ### Baluarte
 
+<img src="assets/images/baluarte-logo.svg" alt="Baluarte logo" width="140">
+
 Baluarte is a self-hosted, open-source platform designed to extend GitLab and GitHub with security governance, compliance evidence, portfolio planning, and labor cost reporting.
 
 It grows out of questions I’ve encountered as an engineering leader: Are repositories following our standards? Can we produce evidence for an audit? Where is engineering time going? How can we give engineering and finance a clearer view of development costs?
