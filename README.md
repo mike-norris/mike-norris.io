@@ -1,75 +1,60 @@
 # Mike Norris
 
-**Director of Software Engineering** · Atlanta metropolitan area, Georgia
+I lead software engineering at DC BLOX, where my team builds the platforms behind data center operations. I’m also building Baluarte through Open Range Labs, bringing together problems I’ve spent years working on: engineering governance, compliance, planning, and understanding the cost of software development.
 
-[LinkedIn](https://www.linkedin.com/in/mikednorris) · [GitHub](https://github.com/mike-norris)
+I still enjoy getting into the code. I also enjoy helping people grow, untangling complicated systems, and giving teams the structure and freedom to do good work.
 
-## About
+## How I got here
 
-Software engineering leader with a history of building and running teams that deliver
-enterprise platforms for companies such as Cbeyond, Birch Communications, Payscape, Banyan Hills
-Technologies, Toshiba and DC BLOX. I build distributed development teams and the governance
-around them, so the platforms they deliver are scalable, flexible and cost-effective.
+My career has taken me through software for schools and local government, telecommunications, payments, connected devices, and data center infrastructure. Each brought different challenges and broadened how I think about engineering.
 
-**Specialties:** web development · backend application development · cloud computing · project
-management · Agile and Scrum · outsource management · IT strategy · compliance (SOC 2, PCI DSS,
-NIST)
+At RDA Systems, I worked on OpenRDA, software supporting schools and local government. That work connected technical decisions to everyday responsibilities: people needed dependable software to do their jobs. Reliability, usability, and support mattered just as much as getting a feature built.
 
-## Experience
+At Cbeyond, and later Birch Communications, my responsibilities grew from writing software to leading the people delivering it. At Birch, I helped organize engineering into four specialized teams and led distributed teams across three continents. Our platforms contributed $16 million in annual revenue, while improvements in automated QA reduced defects by 45%. We also reduced turnover by 35%. Those experiences shaped my interest in how clear ownership, communication, and opportunities to grow affect both delivery and the people doing the work.
 
-### DC BLOX — Director of Software Engineering
-*February 2018 – present · Atlanta metropolitan area*
+At Payscape and Banyan Hills Technologies, I led a 12-person backend team supporting payment platforms processing more than $50 million annually. Secure transactions, cloud infrastructure, and compliance brought technical and business responsibilities close together. Planning and estimation became ways to make commitments people could trust, and mentoring became an increasingly important part of my work.
 
-- Built and lead a cross-functional engineering organization of 15+ developers, QA engineers and
-  support staff, including a contract development team in Latin America.
-- Partner with executive leadership to turn corporate strategy into quarterly roadmaps and KPIs.
-- Oversaw delivery of five enterprise platforms supporting hyperscale data center operations.
-- Lead compliance initiatives (SOC 2, PCI DSS, NIST) with legal, audit and security stakeholders.
-- Reduced incident resolution time by 65% through operational redesign.
-- Championed DevOps and CI/CD modernization, enabling predictable weekly releases.
-- Lead AI adoption to modernize testing and shorten time to production while keeping regulatory
-  integrity.
+Since joining DC BLOX in 2018, I’ve helped build an engineering organization spanning development, QA, support, and a contract team in Latin America. We’ve delivered five enterprise platforms supporting data center operations, established predictable weekly releases, and reduced incident resolution time by 65%.
 
-### Payscape / Banyan Hills Technologies — Web Development Team Lead, Lead Software Engineer
-*April 2017 – February 2018*
+My role now reaches across architecture, delivery, operations, security, and compliance. I enjoy connecting those responsibilities so that the team can understand the purpose of its work and see the difference it makes.
 
-- Directed a 12-person backend team supporting secure payment platforms processing $50M+ a year.
-- Established Agile planning and standardized estimation and metrics; mentored senior engineers
-  into leadership roles.
-- Guided the move to cloud infrastructure while maintaining compliance.
+## What I keep coming back to
 
-### Birch Communications — Software Engineering Manager
-*July 2014 – May 2017*
+**Compliance should be a by-product, not a project.**
+Evidence should accumulate as work happens. Access decisions, reviews, configuration changes, and releases should leave a useful record. Audits still require preparation, but teams should be able to explain how they operate without reconstructing months of history.
 
-- Reorganized engineering into four specialized teams, improving delivery velocity.
-- Led distributed teams across three continents and reduced turnover by 35%.
-- Delivered platforms contributing $16M in annual revenue.
-- Introduced automated QA standards that reduced defect rates by 45%.
+**Distributed teams work when the structure does.**
+Working across countries and time zones has made me pay attention to clear responsibilities, written decisions, sensible handoffs, and shared expectations. People need enough context to make decisions and enough trust to take ownership.
 
-### Cbeyond — Senior Software Engineer
-*2012 – 2014*
+**Tools should earn their place.**
+I enjoy exploring technology, including AI, automation, and open source. I want to understand what a tool improves, what it costs to operate, and whether the team can maintain it. Sometimes that means adopting something new. Sometimes it means simplifying what we already have.
 
-### RDA Systems — Software Engineer
-*January 2008 – April 2012*
+## Beyond engineering
 
-Software for schools and local government (OpenRDA).
+I spent nearly twenty years living in Brazil and speak fluent Brazilian Portuguese. That experience remains a big part of who I am and how I connect with people.
 
-## Education
+Family and faith are central to my life. Years of supporting my son through Scouting, all the way to Eagle Scout, have also given me a lasting appreciation for service, preparation, and leadership learned through experience.
 
-**Howard Payne University** — Bachelor of Arts
+I enjoy writing and exploring questions about faith, responsibility, and family, including through my book project, *I Am*. I’m drawn to understanding how things work, whether that means software, a motorcycle, or an idea I haven’t quite figured out yet.
 
-## Projects
+## What I’m working on
 
 ### Baluarte
-Self-hosted, open-source security governance, compliance evidence, portfolio planning and labor
-cost reporting for GitLab and GitHub, developed by Open Range Labs, LLC.
-- Project: [mike-norris/baluarte](https://github.com/mike-norris/baluarte)
 
-### Common Library
-- Project: [mike-norris/common-lib](https://github.com/mike-norris/common-lib)
-- Documentation: [mike-norris.io/common-lib](https://mike-norris.github.io/common-lib/)
+Baluarte is a self-hosted, open-source platform designed to extend GitLab and GitHub with security governance, compliance evidence, portfolio planning, and labor cost reporting.
 
-## Contact
+It grows out of questions I’ve encountered as an engineering leader: Are repositories following our standards? Can we produce evidence for an audit? Where is engineering time going? How can we give engineering and finance a clearer view of development costs?
 
-Open Range Labs, LLC · Acworth, GA ·
+I’m building Baluarte to make those answers easier to find and maintain.
+
+[Explore Baluarte](https://github.com/mike-norris/baluarte)
+
+## Get in touch
+
+I’m always interested in conversations about engineering leadership, dependable software, open source, and making complicated work easier to manage.
+
+Open Range Labs, LLC  
+Acworth, Georgia  
 [openrangelabs@outlook.com](mailto:openrangelabs@outlook.com)
+
+[LinkedIn](https://www.linkedin.com/in/mikednorris) · [GitHub](https://github.com/mike-norris)
